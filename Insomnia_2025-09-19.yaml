@@ -1,0 +1,306 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756465984710
+  modified: 1756465984710
+  description: ""
+collection:
+  - name: Loja
+    meta:
+      id: fld_657e9cea6ccd44e98cafb0c0635cef25
+      created: 1757081185208
+      modified: 1758284372738
+      sortKey: -1757081185208
+      description: ""
+    children:
+      - url: http://localhost:3000/clientes
+        name: Listar
+        meta:
+          id: req_60ec1a30779647a085ea809b042c7cc4
+          created: 1757094320712
+          modified: 1758288107936
+          isPrivate: false
+          description: ""
+          sortKey: -1757081273361.5
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "João Silva",
+              "cpf": "12345678900",
+              "email": "joao.silva@exemplo.com"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.5.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - name: pedidos
+        meta:
+          id: fld_d073ade59dc048e9811e5fe2adb71cba
+          created: 1757081234303
+          modified: 1758288557634
+          sortKey: -1757081234304
+          description: ""
+        children:
+          - url: http://localhost:3000/clientes
+            name: Listar
+            meta:
+              id: req_13285ae51d644e7688dd3c82f02db165
+              created: 1757085369581
+              modified: 1758288156228
+              isPrivate: false
+              description: ""
+              sortKey: -1757094512452
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos/cadastrar
+            name: Cadastrar
+            meta:
+              id: req_9d385d055f104b06922f4b96c4769037
+              created: 1757092634643
+              modified: 1758289093893
+              isPrivate: false
+              description: ""
+              sortKey: -1757094512727
+            method: POST
+            body:
+              mimeType: application/json
+              text: |
+                {
+                  "clienteId": "CPF_DO_CLIENTE_AQUI",
+                  "dataPedido": "2025-09-19",
+                  "itens": [
+                    {
+                      "produtoId": "ID_DO_PRODUTO_1",
+                      "quantidade": 2
+                    },
+                    {
+                      "produtoId": "ID_DO_PRODUTO_2",
+                      "quantidade": 1
+                    }
+                  ]
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos/A1B2C3
+            name: Buscar
+            meta:
+              id: req_d4689e8c70a644a9855d936a864dac14
+              created: 1757094328728
+              modified: 1758289184770
+              isPrivate: false
+              description: ""
+              sortKey: -1757094512652
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: clientes
+        meta:
+          id: fld_dd707f2b5fc84f1997f7fd79df3dfb1c
+          created: 1757081281831
+          modified: 1758284395909
+          sortKey: -1757081281831
+          description: ""
+        children:
+          - url: http://localhost:3000/clientes/987.654.123-00
+            name: Buscar
+            meta:
+              id: req_979c052953a44b42b5b7557539f30a4b
+              created: 1757085389650
+              modified: 1758288842741
+              isPrivate: false
+              description: ""
+              sortKey: -1756775925958.5
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes/cadastrar
+            name: Cadastrar
+            meta:
+              id: req_c5e9ca14be18496a9aae2237cdf07954
+              created: 1757085400914
+              modified: 1758289607884
+              isPrivate: false
+              description: ""
+              sortKey: -1756621204147.25
+            method: POST
+            body:
+              mimeType: application/json
+              text: |
+                
+                	{
+                  "Nome completo": "Vinicius Guilherme Netto de Godoi",
+                    "E-mail": "godoi.vinicius@gmail.com",
+                    "CPF": "987.456.123-00",
+                    "Telefone": "(11) 123456789",
+                    "Endereço": "Rua das Pedras, 123, Amparo SP"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: produtos
+        meta:
+          id: fld_41c4c8b2c95844faac1a8fe2b8f053ab
+          created: 1758290306007
+          modified: 1758290306007
+          sortKey: -1757081209756
+          description: ""
+        children:
+          - url: http://localhost:3000/produtos
+            name: Listar
+            meta:
+              id: req_c3f325440c66447f99097f2e5fe97474
+              created: 1758290306010
+              modified: 1758290513113
+              isPrivate: false
+              description: ""
+              sortKey: -1757094512452
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/cadastrar
+            name: Cadastrar
+            meta:
+              id: req_388b4b49c78a4514bb2759e8c631a9f4
+              created: 1758290306013
+              modified: 1758290643928
+              isPrivate: false
+              description: ""
+              sortKey: -1757094512727
+            method: POST
+            body:
+              mimeType: application/json
+              text: >-
+                {
+                  codigo: "171",
+                    nome: "Boné Esportivo",
+                    descricao: "Boné ajustável para prática de atividades ao ar livre",
+                    preco: 45.90,
+                    quantidade: 30
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/170
+            name: Buscar
+            meta:
+              id: req_0a151f0a442b47769724e55277986323
+              created: 1758290306014
+              modified: 1758290964547
+              isPrivate: false
+              description: ""
+              sortKey: -1757094512652
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466004265
+    modified: 1756466004265
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466004116
+    modified: 1756466004116
+    isPrivate: false
